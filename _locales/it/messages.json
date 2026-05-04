@@ -1,0 +1,506 @@
+{
+   "aboutSectionTitle": {
+      "message": "Informazioni"
+   },
+   "accountSectionTitle": {
+      "message": "Account"
+   },
+   "alwaysSendCookiesLabel": {
+      "message": "Invia sempre i cookie quando richiesto"
+   },
+   "audioQualityHighLabel": {
+      "message": "Alta qualità"
+   },
+   "audioQualityLowLabel": {
+      "message": "Bassa qualità"
+   },
+   "audioQualityMediumLabel": {
+      "message": "Qualità media"
+   },
+   "audioQualityMediumLowLabel": {
+      "message": "Qualità medio-bassa"
+   },
+   "authenticationFailedError": {
+      "message": "Autenticazione fallita"
+   },
+   "backButtonText": {
+      "message": "← Indietro"
+   },
+   "buttonNotShowAgain": {
+      "message": "Non mostrare più"
+   },
+   "cancelButtonText": {
+      "message": "Annulla"
+   },
+   "checkUpdatesButtonText": {
+      "message": "Controlla aggiornamenti"
+   },
+   "checkingUpdatesText": {
+      "message": "Controllo in corso..."
+   },
+   "confirmAndRetryButtonText": {
+      "message": "Conferma e riprova"
+   },
+   "confirmButtonText": {
+      "message": "Continua"
+   },
+   "confirmPasswordPlaceholder": {
+      "message": "Conferma password"
+   },
+   "continueWithProviderText": {
+      "message": "Continua con $1"
+   },
+   "cookieRequiredMessage": {
+      "message": "Per impostazione predefinita, $2 tenta di scaricare i video in modo anonimo senza inviare cookie di identificazione dell'account a $1. Tuttavia, i video privati, riservati ai membri o con restrizioni di età richiedono un account $1. Questo può accadere anche a causa delle restrizioni di accesso di $1 basate sulla regione, sull'intervallo di indirizzi IP o sull'uso di VPN.\n\nSebbene sia raro, $1 potrebbe limitare il tuo account se scarichi frequentemente in grandi quantità. Considera di accedere a $1 con un account alternativo se sei preoccupato per il rischio."
+   },
+   "cookieRequiredTip": {
+      "message": "Un cookie è una piccola informazione inviata a $1 che può identificare il tuo account."
+   },
+   "cookieRequiredTitle": {
+      "message": "Inviare i cookie?"
+   },
+   "criticalUpdateMessage": {
+      "message": "Devi aggiornare l'estensione per continuare a utilizzarla."
+   },
+   "criticalUpdateTitle": {
+      "message": "⚠️ Aggiornamento critico richiesto"
+   },
+   "currentPlanButtonText": {
+      "message": "Piano attuale"
+   },
+   "daysAgoText": {
+      "message": "$1 giorni fa"
+   },
+   "directoryPickerButton": {
+      "message": "Scegli cartella di download"
+   },
+   "directoryPickerDescription": {
+      "message": "Scegli dove desideri salvare il tuo video."
+   },
+   "directoryPickerTitle": {
+      "message": "Seleziona posizione di download"
+   },
+   "dividerText": {
+      "message": "oppure"
+   },
+   "downloadButtonText": {
+      "message": "Scarica"
+   },
+   "downloadCompletedText": {
+      "message": "Download completato"
+   },
+   "downloadLimitMessage": {
+      "message": "Hai raggiunto il limite mensile di $1 download. Attiva la fatturazione basata sull'utilizzo nelle Impostazioni per continuare a scaricare."
+   },
+   "downloadLimitTitle": {
+      "message": "Limite download raggiunto"
+   },
+   "downloadLimitUsageText": {
+      "message": "Download totali in questo periodo: $1 / $2"
+   },
+   "downloadTrialLimitMessage": {
+      "message": "Hai raggiunto il limite di prova di $1 download. Passa a Pro per continuare a scaricare."
+   },
+   "downloaderSettingsTitle": {
+      "message": "Impostazioni downloader"
+   },
+   "downloadingText": {
+      "message": "Download in corso"
+   },
+   "emailConfirmationMessage": {
+      "message": "Controlla la tua email per il link di conferma"
+   },
+   "emailPlaceholder": {
+      "message": "Email"
+   },
+   "emptyListPlaceholder": {
+      "message": "Visita una pagina video e clicca sul pulsante blu Download sotto il lettore video per iniziare il download."
+   },
+   "endTrialButtonText": {
+      "message": "Termina prova e abbonati a Pro ora..."
+   },
+   "endTrialMessage": {
+      "message": "Cliccando su $1, la tua prova terminerà immediatamente. Se hai un metodo di pagamento salvato, verrai addebitato ora e il tuo abbonamento inizierà. Altrimenti, verrai reindirizzato per completare le informazioni di pagamento. Vuoi procedere?"
+   },
+   "endTrialTitle": {
+      "message": "Termina prova"
+   },
+   "endUserLicenseAgreement": {
+      "message": "EULA"
+   },
+   "errorExtensionCorrupted": {
+      "message": "Sembra che l'estensione sia danneggiata. Installa l'ultima versione per risolvere il problema."
+   },
+   "errorFailGettingPrice": {
+      "message": "Impossibile recuperare i dati sui prezzi attuali. Verifica la tua connessione internet."
+   },
+   "errorInterruptedFileError": {
+      "message": "Download interrotto da un errore del file system: $1"
+   },
+   "errorLivestream": {
+      "message": "Sembra che questo contenuto sia una diretta o che sia terminata di recente. YouTube di solito richiede alcune ore dopo la fine di una diretta per elaborare il video prima che possa essere scaricato. Riprova più tardi."
+   },
+   "errorNetwork": {
+      "message": "Errore di rete"
+   },
+   "errorOpenDirectoryPicker": {
+      "message": "Impossibile aprire la finestra di selezione dei file."
+   },
+   "errorPricingTooOld": {
+      "message": "La versione dell'estensione è obsoleta e potrebbe non mostrare i prezzi attuali. Aggiorna o consulta la pagina di checkout per i prezzi precisi."
+   },
+   "errorServerHttp": {
+      "message": "Si è verificato un errore temporaneo del server. Riprova più tardi."
+   },
+   "errorWasmFeatureUnsupported": {
+      "message": "Questo download richiede una funzione non supportata dal tuo sistema o hardware."
+   },
+   "extDesc": {
+      "message": "Downloader"
+   },
+   "extName": {
+      "message": "Tubly Downloader"
+   },
+   "extStoreDesc": {
+      "message": "YouTube Downloader per video 4K e 1080p, converte in MP3 e salva YouTube Shorts con un clic."
+   },
+   "extStoreName": {
+      "message": "Tubly - Downloader YouTube MP3/MP4/Shorts"
+   },
+   "footnoteCountReset": {
+      "message": "Il conteggio dei download si azzera all'inizio di ogni periodo di fatturazione. I download non utilizzati non vengono riportati."
+   },
+   "footnoteDownloadLimit": {
+      "message": "L'abbonamento mensile include *$1* download per video/audio di qualità premium."
+   },
+   "footnoteRepeatDownload": {
+      "message": "Vengono conteggiati solo i download riusciti e i download ripetuti di un video nello stesso periodo di fatturazione contano una sola volta."
+   },
+   "footnoteShort": {
+      "message": "I video YouTube Shorts contano come *$1* download ciascuno."
+   },
+   "footnoteTax": {
+      "message": "I prezzi non includono le tasse applicabili."
+   },
+   "footnoteTrialDownloadLimit": {
+      "message": "Limitato a una prova per utente. Gli utenti idonei possono effettuare *$1* download premium durante il periodo di prova."
+   },
+   "footnoteUsageBilling": {
+      "message": "Puoi acquistare utilizzo extra a *$1* download per *$2* dopo aver raggiunto il limite mensile."
+   },
+   "forgotPasswordText": {
+      "message": "Password dimenticata?"
+   },
+   "freePlanFeature1Text": {
+      "message": "Download video illimitati in bassa qualità"
+   },
+   "freePlanFeature2Text": {
+      "message": "Download con un clic direttamente dal browser"
+   },
+   "freePlanTitle": {
+      "message": "Gratuito"
+   },
+   "hoursAgoText": {
+      "message": "$1 ore fa"
+   },
+   "invalidUrlError": {
+      "message": "URL non valido"
+   },
+   "invoiceUnpaidText": {
+      "message": "Il tuo account ha una fattura non pagata da un abbonamento precedente."
+   },
+   "justNowText": {
+      "message": "Proprio ora"
+   },
+   "langDefault": {
+      "message": "Impostazione predefinita YouTube"
+   },
+   "langOriginal": {
+      "message": "Traccia audio originale"
+   },
+   "laterButtonText": {
+      "message": "Più tardi"
+   },
+   "learnMoreButtonText": {
+      "message": "Scopri di più"
+   },
+   "loadingText": {
+      "message": "Caricamento"
+   },
+   "loginSignInDescription": {
+      "message": "Accedi per gestire il tuo abbonamento"
+   },
+   "loginSignUpDescription": {
+      "message": "Devi prima creare un account per poter aggiornare o gestire il tuo abbonamento."
+   },
+   "manageSubscriptionButtonText": {
+      "message": "Gestisci abbonamento"
+   },
+   "maxConcurrentDownloadsMessage": {
+      "message": "Massimo 2 download contemporanei. Attendi il completamento dei download in corso. Funzionalità di coda e download playlist in arrivo."
+   },
+   "minutesAgoText": {
+      "message": "$1 min fa"
+   },
+   "monthLabel": {
+      "message": "mese"
+   },
+   "needToLoginMessage": {
+      "message": "Accedi al tuo account $1 sul sito web per continuare"
+   },
+   "newVersionMessage": {
+      "message": "È disponibile una nuova versione."
+   },
+   "noQuotaFirefoxMessage": {
+      "message": "Spazio di archiviazione insufficiente. Il download richiede fino a due volte la dimensione del video nell'unità in cui è installato il browser."
+   },
+   "noQuotaMessage": {
+      "message": "Spazio di archiviazione insufficiente. Il download richiede fino al doppio della dimensione del video sul disco dove è installato Chrome. Usa 'Salva con nome' per scegliere un disco diverso o un'unità esterna con spazio sufficiente."
+   },
+   "notAllowedContentMessage": {
+      "message": "Questo contenuto non è disponibile per il download a causa di restrizioni di copyright o limitazioni di accesso."
+   },
+   "notificationsTitle": {
+      "message": "Notifiche"
+   },
+   "openButtonText": {
+      "message": "Apri"
+   },
+   "openDownloadsFolderButtonText": {
+      "message": "Apri cartella download"
+   },
+   "optionConvertMp3Label": {
+      "message": "Converti file audio in MP3"
+   },
+   "optionConvertMp3Tooltip": {
+      "message": "Quando disattivato, i file audio scaricati manterranno il loro formato originale invece di essere convertiti in MP3."
+   },
+   "optionNotificationsOnPageLabel": {
+      "message": "Mostra notifiche nella pagina video"
+   },
+   "optionSettingsAudioLanguage": {
+      "message": "Lingua audio preferita"
+   },
+   "optionSettingsButtonOnPageLabel": {
+      "message": "Mostra pulsante Impostazioni nella pagina video"
+   },
+   "passwordPlaceholder": {
+      "message": "Password"
+   },
+   "passwordsDoNotMatch": {
+      "message": "Le password non coincidono"
+   },
+   "popupActionButtonSignInText": {
+      "message": "Accedi"
+   },
+   "popupActionButtonUpgradeText": {
+      "message": "Passa a Pro"
+   },
+   "popupSaveAsToastError": {
+      "message": "Impossibile aprire il download 'salva con nome', apri la directory manualmente"
+   },
+   "premiumPlanFeature1Text": {
+      "message": "Scarica video Ultra HD 4K/1080p"
+   },
+   "premiumPlanFeature2Text": {
+      "message": "Scarica audio di alta qualità"
+   },
+   "premiumPlanFeature3Text": {
+      "message": "Scarica video YouTube Shorts"
+   },
+   "premiumPlanFeatureFreeText": {
+      "message": "Include le funzionalità del piano gratuito"
+   },
+   "premiumPlanFeatureLogin": {
+      "message": "Scarica i tuoi video privati o riservati ai membri quando sei connesso"
+   },
+   "premiumPlanTitle": {
+      "message": "Pro"
+   },
+   "priceMonthlyLimitText": {
+      "message": "$1 download premium"
+   },
+   "privacyPolicyLabel": {
+      "message": "Informativa sulla privacy"
+   },
+   "processingText": {
+      "message": "Elaborazione in corso..."
+   },
+   "referralProgramButtonText": {
+      "message": "Inizia ora"
+   },
+   "referralProgramDescription": {
+      "message": "Invita altri e ottieni mesi gratuiti"
+   },
+   "referralProgramLearnMoreSettings": {
+      "message": "Per favore clicca sull'icona dell'estensione nella barra degli strumenti del tuo browser, quindi vai alla pagina Impostazioni nel popup per saperne di più sul programma di referral."
+   },
+   "referralProgramMonthsDescription": {
+      "message": "Invita altri e ottieni fino a $1 mesi gratuiti"
+   },
+   "referralProgramTitle": {
+      "message": "Guadagna mesi gratuiti"
+   },
+   "referralRedeemConfirmationTitle": {
+      "message": "Conferma riscatto referral"
+   },
+   "referralRedeemEndTrialConfirmation": {
+      "message": "Confermando, la tua prova gratuita terminerà immediatamente e verrà attivato un nuovo abbonamento con i mesi gratuiti."
+   },
+   "referralRequiresLoginEndTrialText": {
+      "message": "Per favore accedi per ricevere il tuo link di referral. La tua prova gratuita terminerà una volta creato un account."
+   },
+   "referralRequiresLoginText": {
+      "message": "Per favore accedi per ricevere il tuo link di referral"
+   },
+   "refreshPageMessage": {
+      "message": "Aggiorna la pagina e riprova"
+   },
+   "rememberChoiceLabel": {
+      "message": "Ricorda la mia scelta"
+   },
+   "saveAsDownloadStartedMessage": {
+      "message": "Download avviato. Mantieni questa finestra aperta fino al completamento del download per mantenere l'accesso al filesystem. La finestra si chiuderà automaticamente al termine."
+   },
+   "saveAsFolderAbortedMessage": {
+      "message": "Il tuo browser potrebbe limitare l’accesso a cartelle di sistema come \"Documenti\" e \"Download\". Scegli un’altra cartella oppure crea una sottocartella all’interno di una di esse."
+   },
+   "saveAsMenuItemText": {
+      "message": "Salva con nome..."
+   },
+   "savingText": {
+      "message": "Salvataggio..."
+   },
+   "settingsTitle": {
+      "message": "Impostazioni"
+   },
+   "signInButtonText": {
+      "message": "Accedi"
+   },
+   "signOutButtonText": {
+      "message": "Esci"
+   },
+   "signUpButtonText": {
+      "message": "Registrati"
+   },
+   "signUpConfirmText": {
+      "message": "Confermo di aver letto e accettato i \u003C\u003C1>> e l'\u003C\u003C2>>."
+   },
+   "signingInText": {
+      "message": "Accesso in corso..."
+   },
+   "signingOutText": {
+      "message": "Uscita in corso..."
+   },
+   "socialFollowTooltip": {
+      "message": "Connettiti con noi su $1"
+   },
+   "socialSignInConfirmTitle": {
+      "message": "Accordo sui termini di servizio"
+   },
+   "startTrialButtonText": {
+      "message": "Inizia una prova di 2 giorni"
+   },
+   "subscribeNowButtonText": {
+      "message": "Abbonati ora"
+   },
+   "subscriptionActiveText": {
+      "message": "Abbonamento attivo"
+   },
+   "subscriptionExpiredDateText": {
+      "message": "Abbonamento scaduto: $1"
+   },
+   "subscriptionExpiresDateText": {
+      "message": "Abbonamento attivo fino al: $1"
+   },
+   "subscriptionRenewsDateText": {
+      "message": "L'abbonamento si rinnova automaticamente il $1"
+   },
+   "supportContactLabel": {
+      "message": "Contatto"
+   },
+   "termsOfService": {
+      "message": "Termini di servizio"
+   },
+   "toggleToSignInText": {
+      "message": "Hai già un account? Accedi ora"
+   },
+   "toggleToSignUpText": {
+      "message": "Non hai un account? Registrati ora"
+   },
+   "tooltipErrorCodes": {
+      "message": "Puoi trovare i codici di errore comuni su \u003C\u003C1>>. Se non riesci a trovare una soluzione e il problema persiste, contatta l’assistenza a \u003C\u003C2>>."
+   },
+   "tooltipOpusSupport": {
+      "message": "Questo download contiene audio in formato OPUS. Se riscontri problemi nella riproduzione, utilizza un lettore compatibile come VLC Media Player. Per ulteriori informazioni, visita la pagina di aiuto: \u003C\u003C1>>."
+   },
+   "tooltipVp9Support": {
+      "message": "Il video scaricato è in formato VP9. Se riscontri problemi nella riproduzione, utilizza un lettore compatibile come VLC Media Player. Per ulteriori informazioni, visita la pagina di aiuto: \u003C\u003C1>>."
+   },
+   "trialActiveText": {
+      "message": "Prova attiva"
+   },
+   "trialEndedDateText": {
+      "message": "Prova terminata: $1"
+   },
+   "trialEndsDateText": {
+      "message": "Prova attiva fino al: $1"
+   },
+   "unknownError": {
+      "message": "Errore sconosciuto"
+   },
+   "unknownErrorWithCode": {
+      "message": "Si è verificato un errore: $1"
+   },
+   "unknownErrorWithSubCode": {
+      "message": "Si è verificato un errore: $1($2)"
+   },
+   "unlockPremiumTitle": {
+      "message": "Sblocca funzionalità premium"
+   },
+   "upToDateMessage": {
+      "message": "L'estensione è aggiornata"
+   },
+   "updateAvailableTitle": {
+      "message": "Aggiornamento disponibile"
+   },
+   "updateCheckFailedMessage": {
+      "message": "Impossibile verificare gli aggiornamenti"
+   },
+   "updateDownloadingMessage": {
+      "message": "Download avviato! Controlla la cartella dei download. Per assistenza all'installazione, clicca sul pulsante $1."
+   },
+   "updateHelpButtonText": {
+      "message": "Guida all'installazione"
+   },
+   "updateNowButtonText": {
+      "message": "Aggiorna ora"
+   },
+   "updateRequiredMessage": {
+      "message": "Questa versione dell'estensione non è più supportata. Aggiorna per continuare a utilizzare il servizio."
+   },
+   "updatesSectionTitle": {
+      "message": "Aggiornamenti"
+   },
+   "usageBasedDownloadsText": {
+      "message": "Download totali in questo periodo: $1"
+   },
+   "usageBillingEstimatedChargeText": {
+      "message": "Costo stimato extra: $1"
+   },
+   "usageBillingToggleLabel": {
+      "message": "Attiva fatturazione basata sull'utilizzo"
+   },
+   "usageBillingTooltipText": {
+      "message": "Puoi scegliere di pagare per download extra oltre il limite del piano mensile. Ti verranno addebitati *$1* ogni *$2* download."
+   },
+   "versionLabelText": {
+      "message": "Versione"
+   },
+   "warningOffscreenNoClose": {
+      "message": "NON chiudere questa pagina mentre i download sono in corso. Questa finestra si chiuderà automaticamente una volta completati tutti i download."
+   },
+   "welcomeTitle": {
+      "message": "Benvenuto"
+   }
+}

@@ -1,0 +1,51 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "logo/128.png",
+         "16": "logo/16.png",
+         "32": "logo/32.png",
+         "48": "logo/48.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "libs/k7-XyFMK.js"
+   },
+   "content_scripts": [ {
+      "css": [ "libs/BUZMTcw9.css" ],
+      "js": [ "libs/BJ2anldr.js" ],
+      "matches": [ "https://*.youtube.com/*" ]
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'",
+      "sandbox": "sandbox allow-scripts; script-src 'self' 'unsafe-inline' 'unsafe-eval'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "description": "",
+   "externally_connectable": {
+      "matches": [ "https://tubly.download/*" ]
+   },
+   "homepage_url": "https://tubly.download",
+   "host_permissions": [ "https://*.youtube.com/*", "https://*.googlevideo.com/*", "https://www.google.com/*", "https://*.tubly.download/*", "https://*.ytb.download/*", "https://*.workers.dev/*" ],
+   "icons": {
+      "128": "logo/128.png",
+      "16": "logo/16.png",
+      "32": "logo/32.png",
+      "48": "logo/48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqWitjrjHh6gptCk5NYfkgt9azxJbyoDc8SDtsZtC0kCmEmZtdMlhXBDdJFIU0kapv4Kyt9gbPgFPdViUgE1crVpDzHFJT9KAIhj2UNVUgYmOH2EH6ayefCYio44Ophbb9RBb8bkuAtyzmBnPixftAxAjaZ1fnU94IIzgQKLsycMGtnHowdbr3w/f1On/yzA02IQG6HEoDYtAhNMlUPZWvbqINtH8M4JdrGJLz4KGdZ/DApArpwm+TJUNacB+S4/ofmk4+GdQRIaBTE3GoP7Sm1mLo2wzqMxYJmVEDGy0X2FZ3CxMCSoLOtwz2czM/N+6wBB8ThjbHh3mq2i1d+ALvwIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "110",
+   "name": "__MSG_extName__",
+   "optional_host_permissions": [ "\u003Call_urls>" ],
+   "permissions": [ "alarms", "cookies", "declarativeNetRequestWithHostAccess", "downloads", "downloads.open", "identity", "scripting", "storage", "unlimitedStorage", "downloads.ui", "offscreen" ],
+   "sandbox": {
+      "pages": [ "sandbox.html" ]
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.5.4",
+   "web_accessible_resources": [ {
+      "matches": [ "https://*.youtube.com/*" ],
+      "resources": [ "embed.html", "sandbox.html", "saveas.html", "libs/*", "*.svg" ]
+   } ]
+}
