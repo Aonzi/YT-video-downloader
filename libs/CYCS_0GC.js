@@ -1,5 +1,0 @@
-/*
- */
-function f(a,b){if(a&&typeof a==="object"&&typeof a[18]==="number")b=a;else{b={[18]:b??-1};let c=a?typeof a==="string"?a:a?.message||JSON.stringify(a):"";b[18]===-1&&c==="network error"?(b[18]=3,c=""):b[18]===-1&&/FILE_[A-Z_]+/.test(c)&&(b[18]=3021,b[19]=c,c="");c&&(b[49]=c)}b[67]||(b[67]=a instanceof Error?a.stack:Error().stack?.replace(/^[^\n]+\n[^\n]+(\n|$)/,""));b.message="";return b}
-function h(a,b,c,e=null,g){var d=k;a?.postMessage({rfg:d.i,rfh:{rff:c,rfa:-1,rfb:e,rfc:g,rfd:!g}},{targetOrigin:b})}class l{constructor(){var a={};this.g=new Map;this.i=a.j??"__ydpe";this.h=a.l??"__ydep"}}const k=new l;k.g.set(2,async a=>{try{return eval.call(globalThis,a),!0}catch(b){throw f(b,2013);}});k.g.set(3,async([a,b])=>{const c=window[a];if(typeof c!=="function")throw{[18]:2011,[49]:a};try{return c.apply(window,b)}catch(e){throw f(e,2012);}});
-window.addEventListener("message",async a=>{if(a.data?.rfg===k.h&&a.source){var {rff:b,rfb:c,rfa:e}=a.data.rfh;try{const d=k.g.get(e);if(d){var g=await d(c);h(a.source,a.origin,b,g)}}catch(d){h(a.source,a.origin,b,null,f(d))}}});

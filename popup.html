@@ -1,1 +1,54 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Downloader</title><script crossorigin src="./libs/BgQTQ8_N.js"></script><link rel="stylesheet" crossorigin href="./libs/C5_kBYic.css"></head><body><div id="app"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Video Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <img src="icons/icon48.png" alt="Logo" class="logo">
+      <h1>YT Downloader</h1>
+    </header>
+
+    <div id="status">
+      <div class="status-message">Navigate to a YouTube video to download</div>
+    </div>
+
+    <div id="video-info" class="hidden">
+      <img id="thumbnail" src="" alt="Thumbnail">
+      <div id="video-title"></div>
+      <div id="video-duration"></div>
+    </div>
+
+    <div id="formats-container" class="hidden">
+      <div class="section" id="section-muxed">
+        <h2>Video + Audio</h2>
+        <div class="format-list" id="list-muxed"></div>
+      </div>
+      <div class="section" id="section-video">
+        <h2>Video Only</h2>
+        <div class="format-list" id="list-video"></div>
+      </div>
+      <div class="section" id="section-audio">
+        <h2>Audio Only</h2>
+        <div class="format-list" id="list-audio"></div>
+      </div>
+    </div>
+
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <span>Loading formats...</span>
+    </div>
+
+    <div id="error" class="hidden"></div>
+
+    <footer>
+      <span>Free &amp; Open Source</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
