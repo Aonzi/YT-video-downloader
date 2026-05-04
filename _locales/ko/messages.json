@@ -1,0 +1,506 @@
+{
+   "aboutSectionTitle": {
+      "message": "소개"
+   },
+   "accountSectionTitle": {
+      "message": "계정"
+   },
+   "alwaysSendCookiesLabel": {
+      "message": "필요할 때 항상 쿠키 보내기"
+   },
+   "audioQualityHighLabel": {
+      "message": "고품질"
+   },
+   "audioQualityLowLabel": {
+      "message": "저품질"
+   },
+   "audioQualityMediumLabel": {
+      "message": "중간 품질"
+   },
+   "audioQualityMediumLowLabel": {
+      "message": "중저 품질"
+   },
+   "authenticationFailedError": {
+      "message": "인증 실패"
+   },
+   "backButtonText": {
+      "message": "← 뒤로"
+   },
+   "buttonNotShowAgain": {
+      "message": "다시 표시하지 않기"
+   },
+   "cancelButtonText": {
+      "message": "취소"
+   },
+   "checkUpdatesButtonText": {
+      "message": "업데이트 확인"
+   },
+   "checkingUpdatesText": {
+      "message": "확인 중..."
+   },
+   "confirmAndRetryButtonText": {
+      "message": "확인 후 재시도"
+   },
+   "confirmButtonText": {
+      "message": "계속"
+   },
+   "confirmPasswordPlaceholder": {
+      "message": "비밀번호 확인"
+   },
+   "continueWithProviderText": {
+      "message": "$1로 계속하기"
+   },
+   "cookieRequiredMessage": {
+      "message": "기본적으로 $2는 계정 식별 쿠키를 $1에 보내지 않고 익명으로 동영상을 다운로드하려고 시도합니다. 하지만 비공개, 회원 전용 또는 연령 제한이 있는 동영상은 $1 계정이 필요합니다. 이는 지역, IP 주소 범위 또는 VPN 사용에 따른 $1의 접근 제한으로 인해 발생할 수도 있습니다.\n\n드물지만, 자주 대량으로 다운로드하는 경우 $1이 계정을 제한할 수 있습니다. 위험이 걱정된다면 다른 계정으로 $1에 로그인하는 것을 고려해보세요."
+   },
+   "cookieRequiredTip": {
+      "message": "쿠키는 $1에 보내는 작은 정보로, 계정을 식별할 수 있습니다."
+   },
+   "cookieRequiredTitle": {
+      "message": "쿠키를 보낼까요?"
+   },
+   "criticalUpdateMessage": {
+      "message": "계속 사용하려면 확장 프로그램을 업데이트해야 합니다."
+   },
+   "criticalUpdateTitle": {
+      "message": "⚠️ 중요 업데이트 필요"
+   },
+   "currentPlanButtonText": {
+      "message": "현재 플랜"
+   },
+   "daysAgoText": {
+      "message": "$1일 전"
+   },
+   "directoryPickerButton": {
+      "message": "다운로드 폴더 선택"
+   },
+   "directoryPickerDescription": {
+      "message": "동영상을 저장할 위치를 선택해 주세요."
+   },
+   "directoryPickerTitle": {
+      "message": "다운로드 위치 선택"
+   },
+   "dividerText": {
+      "message": "또는"
+   },
+   "downloadButtonText": {
+      "message": "다운로드"
+   },
+   "downloadCompletedText": {
+      "message": "다운로드 완료"
+   },
+   "downloadLimitMessage": {
+      "message": "월 $1 다운로드 한도에 도달했습니다. 설정에서 사용량 기반 결제를 활성화하여 계속 다운로드하세요."
+   },
+   "downloadLimitTitle": {
+      "message": "다운로드 한도 도달"
+   },
+   "downloadLimitUsageText": {
+      "message": "이 기간 총 다운로드: $1 / $2"
+   },
+   "downloadTrialLimitMessage": {
+      "message": "시험 사용 다운로드 한도 $1에 도달했습니다. Pro로 업그레이드하여 계속 다운로드하세요."
+   },
+   "downloaderSettingsTitle": {
+      "message": "다운로더 설정"
+   },
+   "downloadingText": {
+      "message": "다운로드 중"
+   },
+   "emailConfirmationMessage": {
+      "message": "확인 링크를 이메일에서 확인하세요"
+   },
+   "emailPlaceholder": {
+      "message": "이메일"
+   },
+   "emptyListPlaceholder": {
+      "message": "동영상 페이지를 방문하여 동영상 플레이어 아래의 파란색 다운로드 버튼을 클릭하여 다운로드를 시작하세요."
+   },
+   "endTrialButtonText": {
+      "message": "시험 사용 종료 및 지금 Pro 구독하기..."
+   },
+   "endTrialMessage": {
+      "message": "$1을 클릭하면 시험 사용이 즉시 종료됩니다. 결제 수단이 등록되어 있는 경우 지금 결제되고 구독이 시작됩니다. 등록되어 있지 않은 경우 결제 정보를 입력하는 페이지로 이동합니다. 계속하시겠습니까?"
+   },
+   "endTrialTitle": {
+      "message": "시험 사용 종료"
+   },
+   "endUserLicenseAgreement": {
+      "message": "최종 사용자 라이선스 계약"
+   },
+   "errorExtensionCorrupted": {
+      "message": "확장 프로그램이 손상된 것 같습니다. 최신 버전을 설치하여 이 문제를 해결하세요."
+   },
+   "errorFailGettingPrice": {
+      "message": "현재 가격 데이터를 가져오지 못했습니다. 인터넷 연결을 확인해주세요."
+   },
+   "errorInterruptedFileError": {
+      "message": "파일 시스템 오류로 인해 다운로드가 중단되었습니다: $1"
+   },
+   "errorLivestream": {
+      "message": "이 영상은 라이브 스트림이거나 최근에 종료된 스트림인 것으로 보입니다. YouTube는 스트림 종료 후 영상을 다운로드할 수 있을 정도로 처리하는 데 몇 시간이 필요할 수 있습니다. 나중에 다시 시도해 주세요."
+   },
+   "errorNetwork": {
+      "message": "네트워크 오류"
+   },
+   "errorOpenDirectoryPicker": {
+      "message": "파일 선택 창을 열 수 없습니다."
+   },
+   "errorPricingTooOld": {
+      "message": "확장 프로그램 버전이 오래되어 현재 가격이 표시되지 않을 수 있습니다. 정확한 가격을 확인하려면 업데이트하거나 결제 페이지를 참조하세요."
+   },
+   "errorServerHttp": {
+      "message": "일시적인 서버 오류가 발생했습니다. 나중에 다시 시도해 주세요."
+   },
+   "errorWasmFeatureUnsupported": {
+      "message": "이 다운로드에는 시스템 또는 하드웨어에서 지원하지 않는 기능이 필요합니다."
+   },
+   "extDesc": {
+      "message": "다운로더"
+   },
+   "extName": {
+      "message": "Tubly 다운로더"
+   },
+   "extStoreDesc": {
+      "message": "4K & 1080p 동영상용 YouTube 다운로더, MP3 변환 및 YouTube Shorts를 한 번의 클릭으로 저장."
+   },
+   "extStoreName": {
+      "message": "Tubly - YouTube MP3/MP4/Shorts 다운로드 도구"
+   },
+   "footnoteCountReset": {
+      "message": "다운로드 횟수는 각 결제 기간 시작 시 재설정됩니다. 미사용 다운로드는 이월되지 않습니다."
+   },
+   "footnoteDownloadLimit": {
+      "message": "월간 구독에는 프리미엄 품질 동영상/오디오 *$1* 다운로드가 포함됩니다."
+   },
+   "footnoteRepeatDownload": {
+      "message": "성공한 다운로드만 계산되며, 같은 결제 기간 내에서 동일한 동영상을 반복 다운로드할 경우 한 번만 계산됩니다."
+   },
+   "footnoteShort": {
+      "message": "YouTube Shorts 동영상은 각각 *$1* 다운로드로 계산됩니다."
+   },
+   "footnoteTax": {
+      "message": "가격에는 적용되는 세금이 포함되어 있지 않습니다."
+   },
+   "footnoteTrialDownloadLimit": {
+      "message": "사용자당 1회 체험판으로 제한됩니다. 자격이 있는 사용자는 체험 기간 동안 *$1*회의 프리미엄 다운로드를 할 수 있습니다."
+   },
+   "footnoteUsageBilling": {
+      "message": "월간 한도 도달 후 *$1* 다운로드당 *$2*의 추가 사용량을 구매할 수 있습니다."
+   },
+   "forgotPasswordText": {
+      "message": "비밀번호를 잊으셨나요?"
+   },
+   "freePlanFeature1Text": {
+      "message": "저품질의 무제한 동영상 다운로드"
+   },
+   "freePlanFeature2Text": {
+      "message": "브라우저에서 바로 원클릭 다운로드"
+   },
+   "freePlanTitle": {
+      "message": "무료"
+   },
+   "hoursAgoText": {
+      "message": "$1시간 전"
+   },
+   "invalidUrlError": {
+      "message": "잘못된 URL"
+   },
+   "invoiceUnpaidText": {
+      "message": "계정에 이전 구독의 미지불 청구서가 있습니다."
+   },
+   "justNowText": {
+      "message": "방금 전"
+   },
+   "langDefault": {
+      "message": "YouTube 기본값"
+   },
+   "langOriginal": {
+      "message": "원본 오디오 트랙"
+   },
+   "laterButtonText": {
+      "message": "나중에"
+   },
+   "learnMoreButtonText": {
+      "message": "더 알아보기"
+   },
+   "loadingText": {
+      "message": "로딩 중"
+   },
+   "loginSignInDescription": {
+      "message": "구독을 관리하려면 로그인하세요"
+   },
+   "loginSignUpDescription": {
+      "message": "업그레이드하거나 구독을 관리하려면 먼저 계정을 만들어야 합니다."
+   },
+   "manageSubscriptionButtonText": {
+      "message": "구독 관리"
+   },
+   "maxConcurrentDownloadsMessage": {
+      "message": "한 번에 최대 2개 다운로드 가능. 현재 다운로드가 완료될 때까지 기다려 주세요. 대기열 및 재생목록 다운로드 기능이 곧 제공됩니다."
+   },
+   "minutesAgoText": {
+      "message": "$1분 전"
+   },
+   "monthLabel": {
+      "message": "월"
+   },
+   "needToLoginMessage": {
+      "message": "계속하려면 웹사이트에서 $1 계정에 로그인하세요"
+   },
+   "newVersionMessage": {
+      "message": "새 버전이 사용 가능합니다."
+   },
+   "noQuotaFirefoxMessage": {
+      "message": "저장 공간이 부족합니다. 다운로드하려면 브라우저가 설치된 드라이브에 비디오 크기의 최대 2배 공간이 필요합니다."
+   },
+   "noQuotaMessage": {
+      "message": "저장 공간이 부족합니다. 다운로드에는 Chrome이 설치된 드라이브에 동영상 크기의 최대 2배 공간이 필요합니다. '다른 이름으로 저장'을 사용하여 충분한 공간이 있는 다른 드라이브나 외부 저장 장치를 선택하세요."
+   },
+   "notAllowedContentMessage": {
+      "message": "저작권 제한 또는 접근 제한으로 인해 이 콘텐츠를 다운로드할 수 없습니다."
+   },
+   "notificationsTitle": {
+      "message": "알림"
+   },
+   "openButtonText": {
+      "message": "열기"
+   },
+   "openDownloadsFolderButtonText": {
+      "message": "다운로드 폴더 열기"
+   },
+   "optionConvertMp3Label": {
+      "message": "오디오 파일을 MP3로 변환"
+   },
+   "optionConvertMp3Tooltip": {
+      "message": "비활성화하면 다운로드한 오디오 파일이 MP3로 변환되지 않고 원래 형식을 유지합니다."
+   },
+   "optionNotificationsOnPageLabel": {
+      "message": "비디오 페이지에 알림 표시"
+   },
+   "optionSettingsAudioLanguage": {
+      "message": "선호하는 오디오 언어"
+   },
+   "optionSettingsButtonOnPageLabel": {
+      "message": "비디오 페이지에 설정 버튼 표시"
+   },
+   "passwordPlaceholder": {
+      "message": "비밀번호"
+   },
+   "passwordsDoNotMatch": {
+      "message": "비밀번호가 일치하지 않습니다"
+   },
+   "popupActionButtonSignInText": {
+      "message": "로그인"
+   },
+   "popupActionButtonUpgradeText": {
+      "message": "Pro로 업그레이드"
+   },
+   "popupSaveAsToastError": {
+      "message": "다른 이름으로 저장 다운로드를 열 수 없습니다. 수동으로 디렉토리를 열어주세요"
+   },
+   "premiumPlanFeature1Text": {
+      "message": "울트라 HD 4K/1080p 동영상 다운로드"
+   },
+   "premiumPlanFeature2Text": {
+      "message": "고품질 오디오 다운로드"
+   },
+   "premiumPlanFeature3Text": {
+      "message": "YouTube Shorts 동영상 다운로드"
+   },
+   "premiumPlanFeatureFreeText": {
+      "message": "무료 플랜 기능 포함"
+   },
+   "premiumPlanFeatureLogin": {
+      "message": "로그인 시 개인 또는 회원 전용 동영상을 다운로드하세요"
+   },
+   "premiumPlanTitle": {
+      "message": "Pro"
+   },
+   "priceMonthlyLimitText": {
+      "message": "$1 프리미엄 다운로드"
+   },
+   "privacyPolicyLabel": {
+      "message": "개인정보 처리방침"
+   },
+   "processingText": {
+      "message": "처리 중..."
+   },
+   "referralProgramButtonText": {
+      "message": "지금 시작하기"
+   },
+   "referralProgramDescription": {
+      "message": "다른 사람을 추천하고 무료 개월을 받으세요"
+   },
+   "referralProgramLearnMoreSettings": {
+      "message": "브라우저 도구 모음에서 확장 프로그램 아이콘을 클릭한 다음 팝업의 설정 페이지로 이동하여 추천 프로그램에 대해 자세히 알아보세요."
+   },
+   "referralProgramMonthsDescription": {
+      "message": "다른 사람을 추천하고 최대 $1개월 무료로 받으세요"
+   },
+   "referralProgramTitle": {
+      "message": "무료 개월 획득하기"
+   },
+   "referralRedeemConfirmationTitle": {
+      "message": "추천 사용 확인"
+   },
+   "referralRedeemEndTrialConfirmation": {
+      "message": "확인하면 체험판이 즉시 종료되고 무료 개월이 포함된 새 구독이 활성화됩니다."
+   },
+   "referralRequiresLoginEndTrialText": {
+      "message": "추천 링크를 받으려면 로그인해 주세요. 계정을 생성하면 체험판이 종료됩니다."
+   },
+   "referralRequiresLoginText": {
+      "message": "추천 링크를 받으려면 로그인해 주세요"
+   },
+   "refreshPageMessage": {
+      "message": "페이지를 새로고침하고 다시 시도하세요"
+   },
+   "rememberChoiceLabel": {
+      "message": "내 선택 기억하기"
+   },
+   "saveAsDownloadStartedMessage": {
+      "message": "다운로드가 시작되었습니다. 파일 시스템 접근을 유지하기 위해 다운로드가 완료될 때까지 이 창을 열어두세요. 완료되면 창이 자동으로 닫힙니다."
+   },
+   "saveAsFolderAbortedMessage": {
+      "message": "브라우저가 \"문서\" 또는 \"다운로드\"와 같은 시스템 폴더에 대한 접근을 제한할 수 있습니다. 다른 폴더를 선택하거나 해당 폴더 안에 하위 폴더를 만들어 주세요."
+   },
+   "saveAsMenuItemText": {
+      "message": "다른 이름으로 저장..."
+   },
+   "savingText": {
+      "message": "저장 중..."
+   },
+   "settingsTitle": {
+      "message": "설정"
+   },
+   "signInButtonText": {
+      "message": "로그인"
+   },
+   "signOutButtonText": {
+      "message": "로그아웃"
+   },
+   "signUpButtonText": {
+      "message": "가입하기"
+   },
+   "signUpConfirmText": {
+      "message": "\u003C\u003C1>>과(와) \u003C\u003C2>>을(를) 읽고 동의합니다."
+   },
+   "signingInText": {
+      "message": "로그인 중..."
+   },
+   "signingOutText": {
+      "message": "로그아웃 중..."
+   },
+   "socialFollowTooltip": {
+      "message": "$1에서 저희와 연결하세요"
+   },
+   "socialSignInConfirmTitle": {
+      "message": "서비스 이용 약관 동의"
+   },
+   "startTrialButtonText": {
+      "message": "2일 무료 체험 시작"
+   },
+   "subscribeNowButtonText": {
+      "message": "지금 구독하기"
+   },
+   "subscriptionActiveText": {
+      "message": "구독 활성화됨"
+   },
+   "subscriptionExpiredDateText": {
+      "message": "구독 만료: $1"
+   },
+   "subscriptionExpiresDateText": {
+      "message": "구독 유효 기간: $1까지"
+   },
+   "subscriptionRenewsDateText": {
+      "message": "구독은 $1에 자동 갱신됩니다"
+   },
+   "supportContactLabel": {
+      "message": "문의하기"
+   },
+   "termsOfService": {
+      "message": "서비스 이용 약관"
+   },
+   "toggleToSignInText": {
+      "message": "이미 계정이 있으신가요? 지금 로그인"
+   },
+   "toggleToSignUpText": {
+      "message": "계정이 없으신가요? 지금 가입하기"
+   },
+   "tooltipErrorCodes": {
+      "message": "일반적인 오류 코드는 \u003C\u003C1>>에서 확인할 수 있습니다. 해결책을 찾지 못하고 문제가 계속되면 \u003C\u003C2>>로 지원팀에 문의해 주세요."
+   },
+   "tooltipOpusSupport": {
+      "message": "이 다운로드에는 OPUS 형식의 오디오가 포함되어 있습니다. 재생에 문제가 발생하면 VLC Media Player와 같은 호환 플레이어를 사용하세요. 자세한 정보는 도움말 페이지 \u003C\u003C1>>을 방문하세요."
+   },
+   "tooltipVp9Support": {
+      "message": "다운로드된 비디오는 VP9 형식입니다. 재생에 문제가 발생하면 VLC Media Player와 같은 호환 플레이어를 사용하세요. 자세한 정보는 도움말 페이지 \u003C\u003C1>>을 방문하세요."
+   },
+   "trialActiveText": {
+      "message": "시험 사용 활성화됨"
+   },
+   "trialEndedDateText": {
+      "message": "시험 사용 종료: $1"
+   },
+   "trialEndsDateText": {
+      "message": "시험 사용 유효 기간: $1까지"
+   },
+   "unknownError": {
+      "message": "알 수 없는 오류"
+   },
+   "unknownErrorWithCode": {
+      "message": "오류 발생: $1"
+   },
+   "unknownErrorWithSubCode": {
+      "message": "오류 발생: $1($2)"
+   },
+   "unlockPremiumTitle": {
+      "message": "프리미엄 기능 잠금 해제"
+   },
+   "upToDateMessage": {
+      "message": "확장 프로그램이 최신 상태입니다"
+   },
+   "updateAvailableTitle": {
+      "message": "업데이트 가능"
+   },
+   "updateCheckFailedMessage": {
+      "message": "업데이트 확인 실패"
+   },
+   "updateDownloadingMessage": {
+      "message": "다운로드가 시작되었습니다! 다운로드 폴더를 확인하세요. 설치 도움말은 $1 버튼을 클릭하세요."
+   },
+   "updateHelpButtonText": {
+      "message": "설치 가이드"
+   },
+   "updateNowButtonText": {
+      "message": "지금 업데이트"
+   },
+   "updateRequiredMessage": {
+      "message": "이 확장 프로그램 버전은 더 이상 지원되지 않습니다. 서비스를 계속 사용하려면 업데이트하세요."
+   },
+   "updatesSectionTitle": {
+      "message": "업데이트"
+   },
+   "usageBasedDownloadsText": {
+      "message": "이 기간 총 다운로드: $1"
+   },
+   "usageBillingEstimatedChargeText": {
+      "message": "예상 초과 요금: $1"
+   },
+   "usageBillingToggleLabel": {
+      "message": "사용량 기반 결제 활성화"
+   },
+   "usageBillingTooltipText": {
+      "message": "월간 플랜 한도를 초과하는 추가 다운로드에 대해 결제할 수 있습니다. *$2* 다운로드마다 *$1*이 청구됩니다."
+   },
+   "versionLabelText": {
+      "message": "버전"
+   },
+   "warningOffscreenNoClose": {
+      "message": "다운로드가 진행 중일 때 이 페이지를 닫지 마십시오. 모든 다운로드가 완료되면 이 창은 자동으로 닫힙니다."
+   },
+   "welcomeTitle": {
+      "message": "환영합니다"
+   }
+}

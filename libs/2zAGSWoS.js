@@ -1,0 +1,1 @@
+function b(){var a=new URLSearchParams(location.search);const c=a.get("id"),d=a.get("fid");a=document.createElement("iframe");document.body.append(a);a.onload=()=>{window.parent.postMessage({type:"EMBED_IFRAME_LOADED",fid:d},"*")};a.src=`https://www.youtube.com/embed/${c}?dd=1`}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",b):b();
