@@ -1,0 +1,158 @@
+/* ─── Download Button ─────────────────────────────────────────── */
+.ytdl-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 20px;
+  background: #3ea6ff;
+  color: #fff;
+  font-family: 'Roboto', 'Arial', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  vertical-align: middle;
+  line-height: 1;
+}
+.ytdl-download-btn:hover {
+  background: #65b8ff;
+}
+.ytdl-download-btn svg {
+  flex-shrink: 0;
+}
+
+/* Shorts variant */
+.ytdl-download-btn.ytdl-shorts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  margin: 8px 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 10px;
+}
+.ytdl-download-btn.ytdl-shorts:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ─── Dropdown ────────────────────────────────────────────────── */
+#ytdl-dropdown {
+  background: #212121;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  min-width: 280px;
+  max-width: 360px;
+  max-height: 420px;
+  overflow-y: auto;
+  font-family: 'Roboto', 'Arial', sans-serif;
+  color: #fff;
+  z-index: 99999;
+}
+
+.ytdl-dropdown-content {
+  padding: 12px 0;
+}
+
+.ytdl-title {
+  padding: 4px 16px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #aaa;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ytdl-section-label {
+  padding: 10px 16px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #3ea6ff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ytdl-format-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  text-align: left;
+  transition: background 0.15s;
+}
+.ytdl-format-btn:hover {
+  background: #383838;
+}
+
+.ytdl-qual {
+  font-weight: 500;
+}
+
+.ytdl-meta {
+  font-size: 12px;
+  color: #aaa;
+  margin-left: 12px;
+  flex-shrink: 0;
+}
+
+.ytdl-loading,
+.ytdl-error {
+  padding: 20px 16px;
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.ytdl-error {
+  color: #f44;
+}
+
+/* ─── Toast ───────────────────────────────────────────────────── */
+#ytdl-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #323232;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: 'Roboto', 'Arial', sans-serif;
+  font-size: 14px;
+  z-index: 999999;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+#ytdl-toast.ytdl-toast-show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ─── scrollbar styling for dropdown ──────────────────────────── */
+#ytdl-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+#ytdl-dropdown::-webkit-scrollbar-track {
+  background: transparent;
+}
+#ytdl-dropdown::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 3px;
+}
